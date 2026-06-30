@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Browse the luxury property gallery curated for Luxury Real Estate’s Seattle Belltown digital experience."
+    />
+    <title>Gallery | Luxury Real Estate</title>
+    <script type="module" src="/src/main.js"></script>
+  </head>
+  <body data-page="gallery" id="top">
+    <div class="page-loader"><div class="page-loader__mark">Luxury Real Estate</div></div>
+    <div class="cursor-ring" aria-hidden="true"></div>
+    <div data-site-header></div>
+    <main>
+      <section class="section hero">
+        <div class="shell">
+          <p class="eyebrow">Editorial Gallery</p>
+          <h1 class="page-title">A visual rhythm built around architecture, light, and material calm.</h1>
+          <p class="section-intro">
+            The gallery takes its cues from the Pinterest reference: sparse framing, cinematic contrast,
+            and image pacing that feels like a luxury magazine rather than a property portal.
+          </p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="shell gallery-grid" data-gallery-grid></div>
+      </section>
+    </main>
+    <div data-site-footer></div>
+    <div class="lightbox" data-lightbox-modal hidden><img alt="Expanded gallery item" /></div>
+  </body>
+</html>
