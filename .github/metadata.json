@@ -1,0 +1,13 @@
+{
+  "description": "A premium, dark-themed real estate portal for Who's Who in Luxury Real Estate (LRE®). Built with Vite 7, Tailwind CSS 4, and Vanilla JS.",
+  "topics": [
+    "vite",
+    "tailwind-css",
+    "glassmorphism",
+    "real-estate-website",
+    "premium-ui",
+    "interactive-cards",
+    "vanilla-javascript",
+    "responsive-web-design"
+  ]
+}

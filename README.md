@@ -46,14 +46,18 @@
 
 <br />
 
-## 📸 Preview
+## 📸 Visual Previews & Key Sections
 
+### 1. Homepage Hero & Interactive Search Widget
+The dark luxury theme is paired with an interactive search widget for properties and agents, built with glassmorphic cards and a radial golden cursor glow.
 <div align="center">
+  <img src="screenshots/hero.png" alt="Luxury Real Estate Hero & Search Widget" width="90%" style="border-radius: 8px; margin-bottom: 24px; box-shadow: 0 10px 30px rgba(0,0,0,0.3);" />
+</div>
 
-| Homepage Hero & Search | Destinations & Magazine |
-|:---:|:---:|
-| ![Hero Section](https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=600&q=60) | ![Destinations](https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=600&q=60) |
-
+### 2. Curated Properties & Global Destinations
+A premium grid displaying regional luxury listing categories and active locations around the globe.
+<div align="center">
+  <img src="screenshots/properties.png" alt="Luxury Real Estate Destinations Grid" width="90%" style="border-radius: 8px; box-shadow: 0 10px 30px rgba(0,0,0,0.3);" />
 </div>
 
 <br />
